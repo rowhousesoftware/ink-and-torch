@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "com.rowhousesoftware/ink-and-torch",
+  "title": "Ink & Torch",
+  "description": "Battle maps for tabletop games, with a room key and a VTT file.",
+  "websiteUrl": "https://maps.rowhousesoftware.com",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/rowhousesoftware/ink-and-torch",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://maps.rowhousesoftware.com/mcp"
+    }
+  ]
+}
