@@ -34,7 +34,7 @@ None. It's open. No key and no sign in.
 
 ## Help
 
-- Site: https://maps.rowhousesoftware.com
+- Site: https://inkandtorch.com
 - Email: support@rowhousesoftware.com
 
 Made by [Rowhouse Software](https://rowhousesoftware.com).

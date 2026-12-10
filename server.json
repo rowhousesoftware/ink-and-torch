@@ -3,8 +3,8 @@
   "name": "com.rowhousesoftware/ink-and-torch",
   "title": "Ink & Torch",
   "description": "Battle maps for tabletop games, with a room key and a VTT file.",
-  "websiteUrl": "https://maps.rowhousesoftware.com",
-  "version": "1.0.0",
+  "websiteUrl": "https://inkandtorch.com",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/rowhousesoftware/ink-and-torch",
     "source": "github"
